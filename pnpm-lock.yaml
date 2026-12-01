@@ -320,8 +320,8 @@ importers:
         specifier: ^2.2.1
         version: 2.2.1
       '@sanity/tsdown-config':
-        specifier: ^0.35.2
-        version: 0.35.2(@types/node@26.6.11)(oxc-transform-react@0.158.0)(tsdown@0.23.7(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2))(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: ^0.35.3
+        version: 0.35.3(@types/node@26.6.11)(oxc-transform-react@0.158.0)(tsdown@0.23.7(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2))(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       '@testing-library/dom':
         specifier: ^10.4.2
         version: 10.4.2
@@ -1556,8 +1556,8 @@ packages:
   '@sanity/tsconfig@2.2.1':
     resolution: {integrity: sha512-1HbvN+W2bWixgXQnvJ9rev5vJaSbN62d+r0Y2pN6XsK6/MP9JfVyF90elBuIrDENTGgVmxB403+gZow45wq+Pg==}
 
-  '@sanity/tsdown-config@0.35.2':
-    resolution: {integrity: sha512-LVKxUhVefEAHNHIN+uVadie5IRsgpeU8kHbPMTH3m58DekqrbiJyhbSrGJ6zv0hxhXeUXwE04803xXYMeybneQ==}
+  '@sanity/tsdown-config@0.35.3':
+    resolution: {integrity: sha512-pKOQtnaTDLBZOJVdaino+fyLzprE6yaY4IOF/abMVfdnVlbBDzPvLLZThLdbQcvMTikFj5k3Z9SXG3oKldMp0g==}
     engines: {node: ^22.18.0 || ^24.11.0 || >=26.0.0}
     peerDependencies:
       '@babel/core': '*'
@@ -3860,7 +3860,7 @@ snapshots:
 
   '@sanity/tsconfig@2.2.1': {}
 
-  '@sanity/tsdown-config@0.35.2(@types/node@26.6.11)(oxc-transform-react@0.158.0)(tsdown@0.23.7(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2))(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@sanity/tsdown-config@0.35.3(@types/node@26.6.11)(oxc-transform-react@0.158.0)(tsdown@0.23.7(oxc-resolver@11.24.2)(publint@0.3.25)(typescript@7.0.2))(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@microsoft/api-extractor': 7.60.2(@types/node@26.6.11)
       '@microsoft/tsdoc-config': 0.18.3
