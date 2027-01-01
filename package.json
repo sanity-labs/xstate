@@ -23,7 +23,7 @@
     "knip": "^6.49.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxlint-tsgolint": "~7.0.2009",
     "typescript": "catalog:"
   },
   "engines": {
